@@ -1,0 +1,642 @@
+[
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/126.0.0.0 Safari\/537.36",
+        "Frequency":36.19,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 126.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36",
+        "Frequency":24.35,
+        "Operating system":"Windows 10\/11",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/131.0.0.0 Safari\/537.36",
+        "Frequency":6.85,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 131.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/124.0.0.0 Safari\/537.36",
+        "Frequency":4.89,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 124.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/111.0.0.0 Safari\/537.36",
+        "Frequency":3.76,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 111.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/17.6 Safari\/605.1.15",
+        "Frequency":3.38,
+        "Operating system":"Mac 10.15.7",
+        "Browser":"Safari 17.6",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/124.0 Safari\/537.36",
+        "Frequency":3.1,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 124.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.0.0 Safari\/537.36",
+        "Frequency":2.11,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 158.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64; rv:34.0) Gecko\/20100101 Firefox\/34.0",
+        "Frequency":1.6,
+        "Operating system":"Windows 7",
+        "Browser":"Firefox 34.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/38.0.2125.122",
+        "Frequency":1.57,
+        "Operating system":"Windows 7",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/39.0.2171.95",
+        "Frequency":1.54,
+        "Operating system":"Windows 7",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/39.0.2171.71",
+        "Frequency":1.53,
+        "Operating system":"Windows 7",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 5.1; U; en; rv:1.8.1) Gecko\/20061208 Firefox\/2.0.0 Opera 9.50",
+        "Frequency":1.52,
+        "Operating system":"Windows XP",
+        "Browser":"Opera 9.50",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/131.0.0.0 Safari\/537.36",
+        "Frequency":1.48,
+        "Operating system":"Mac 10.15.7",
+        "Browser":"Chrome 131.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/30.0.1599.101",
+        "Frequency":1.47,
+        "Operating system":"Windows 7",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 6.1; WOW64) AppleWebKit\/537.1 (KHTML, like Gecko) Chrome\/21.0.1180.71",
+        "Frequency":1.43,
+        "Operating system":"Windows 7",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/120.0.0.0 Safari\/537.36",
+        "Frequency":0.97,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 120.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/122.0.0.0 Safari\/537.3",
+        "Frequency":0.83,
+        "Operating system":"Windows 10\/11",
+        "Browser":"Chrome 122.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) Chrome\/120.0.0.0",
+        "Frequency":0.75,
+        "Operating system":"Windows 10\/11",
+        "Browser":null,
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+        "Frequency":0.68,
+        "Operating system":"Chrome OS 14541.0.0",
+        "Browser":"Chrome 150.0.0.0",
+        "section":"Most Common Desktop User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/13.0.3 Mobile\/15E148 Safari\/604.1",
+        "Frequency":21.57,
+        "Operating system":"iOS 13.2.3",
+        "Browser":"Mobile Safari 13.0.3",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/131.0.0.0 Mobile Safari\/537.36",
+        "Frequency":16.09,
+        "Operating system":"Android 10",
+        "Browser":"Chrome Mobile 131.0.0.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.0.0 Mobile Safari\/537.36",
+        "Frequency":16.01,
+        "Operating system":"Android 10",
+        "Browser":"Chrome Mobile 158.0.0.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/27.2 Mobile\/15E148 Safari\/604.1",
+        "Frequency":7.72,
+        "Operating system":"iOS 27.2",
+        "Browser":"Mobile Safari 27.2",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/18.5 Mobile\/15E148 Safari\/604.1",
+        "Frequency":5.54,
+        "Operating system":"iOS 18.5",
+        "Browser":"Mobile Safari 18.5",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 5.1; itel it1407 Build\/LMY47D) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/39.0.0.0 Mobile Safari\/537.36",
+        "Frequency":5.48,
+        "Operating system":"Android 5.1",
+        "Browser":"Chrome Webview 39.0.0.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"it1407"
+    },
+    {
+        "User agent":"Mozlila\/5.0 (Linux; Android 7.0; SM-G892A Bulid\/NRD90M; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/60.0.3112.107 Moblie Safari\/537.36",
+        "Frequency":4.82,
+        "Operating system":"Android 7.0",
+        "Browser":"Chrome Webview 60.0.3112.107",
+        "section":"Most Common Mobile User Agents",
+        "Device":"Galaxy S8 Active"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.6.1 Mobile\/15E148 Safari\/604.1",
+        "Frequency":3.11,
+        "Operating system":"iOS 26.6.1",
+        "Browser":"Mobile Safari 26.6.1",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 11; Redmi Pad Pro; Build\/RD2A.240612.42) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/104.0.5112.92 Mobile Safari\/537.36",
+        "Frequency":2.3,
+        "Operating system":"Android 11",
+        "Browser":"Chrome Mobile 104.0.5112.92",
+        "section":"Most Common Mobile User Agents",
+        "Device":"Redmi Pad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Android 10; Mobile; rv:115.7.0) Gecko\/115.7.0 Firefox\/115.7.0",
+        "Frequency":2.03,
+        "Operating system":"Android 10",
+        "Browser":"Firefox Mobile 115.7.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/27.0 Mobile\/15E148 Safari\/604.1",
+        "Frequency":2.0,
+        "Operating system":"iOS 27.0",
+        "Browser":"Mobile Safari 27.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; Mi 11 Lite 5G; Build\/QP1A.250614.16) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/103.0.5060.64 Mobile Safari\/537.36",
+        "Frequency":1.77,
+        "Operating system":"Android 10",
+        "Browser":"Chrome Mobile 103.0.5060.64",
+        "section":"Most Common Mobile User Agents",
+        "Device":"Mi 11 Lite 5G"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/27.0.1 Mobile\/15E148 Safari\/604.1",
+        "Frequency":1.71,
+        "Operating system":"iOS 27.0.1",
+        "Browser":"Mobile Safari 27.0.1",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/148.0.0.0 Mobile Safari\/537.36",
+        "Frequency":1.71,
+        "Operating system":"Android 10",
+        "Browser":"Chrome Mobile 148.0.0.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.5.2 Mobile\/15E148 Safari\/604.1",
+        "Frequency":1.53,
+        "Operating system":"iOS 26.5.2",
+        "Browser":"Mobile Safari 26.5.2",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPhone; CPU iPhone OS 17_2 like Mac OS X) AppleWebKit\/537.36 (KHTML, like Gecko) CriOS\/111.0.5563.198 Mobile\/15E148 Safari\/537.36",
+        "Frequency":1.39,
+        "Operating system":"iOS 17.2",
+        "Browser":"Chrome Mobile iOS 111.0.5563.198",
+        "section":"Most Common Mobile User Agents",
+        "Device":"iPhone"
+    },
+    {
+        "User agent":"NetworkingExtension\/8625.2.8.10.7 Network\/6681.42.3 iOS\/27.2.1",
+        "Frequency":1.36,
+        "Operating system":"iOS 27.2.1",
+        "Browser":"Mobile Safari 27.2.1",
+        "section":"Most Common Mobile User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Android 15; Mobile; rv:161.0) Gecko\/161.0 Firefox\/161.0",
+        "Frequency":1.34,
+        "Operating system":"Android 15",
+        "Browser":"Firefox Mobile 161.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 7.0; SM-G892A Build\/NRD90M; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/60.0.3112.107 Mobile Safari\/537.36",
+        "Frequency":1.28,
+        "Operating system":"Android 7.0",
+        "Browser":"Chrome Webview 60.0.3112.107",
+        "section":"Most Common Mobile User Agents",
+        "Device":"Galaxy S8 Active"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 14; Pixel 8) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/122.0.0.0 Mobile Safari\/537.36",
+        "Frequency":1.24,
+        "Operating system":"Android 14",
+        "Browser":"Chrome Mobile 122.0.0.0",
+        "section":"Most Common Mobile User Agents",
+        "Device":"Pixel 8"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 17_4 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/17.4 Mobile\/15E148 Safari\/604.1",
+        "Frequency":22.52,
+        "Operating system":"iPadOS 17.4",
+        "Browser":"Mobile Safari 17.4",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.0.0 Safari\/537.36",
+        "Frequency":17.12,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 158.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 11; KFQUWI) AppleWebKit\/537.36 (KHTML, like Gecko) Silk\/156.4.1 like Chrome\/156.0.8078.114 Safari\/537.36",
+        "Frequency":11.71,
+        "Operating system":"Fire OS 8",
+        "Browser":"Mobile Silk 156.4.1",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Fire 7 (2022)"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.0.0 Safari\/537.36 EdgA\/158.0.0.0",
+        "Frequency":10.81,
+        "Operating system":"Android 10",
+        "Browser":"Microsoft Edge 158.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 27_2 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) CriOS\/115.0.5790.130 Mobile\/15E148 Safari\/604.1",
+        "Frequency":6.31,
+        "Operating system":"iPadOS 27.2",
+        "Browser":"Chrome Mobile iOS 115.0.5790.130",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/156.0.0.0 Safari\/537.36",
+        "Frequency":6.31,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 156.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/138.0.0.0 Safari\/537.36",
+        "Frequency":4.5,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 138.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 11; KFQUWI) AppleWebKit\/537.36 (KHTML, like Gecko) Silk\/156.3.2 like Chrome\/156.0.8078.96 Safari\/537.36",
+        "Frequency":3.6,
+        "Operating system":"Fire OS 8",
+        "Browser":"Mobile Silk 156.3.2",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Fire 7 (2022)"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 27_2_1 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.2 Mobile\/15E148 Safari\/604.1",
+        "Frequency":2.7,
+        "Operating system":"iPadOS 27.2.1",
+        "Browser":"Mobile Safari 26.2",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Safari",
+        "Frequency":2.7,
+        "Operating system":"iPadOS 18.7",
+        "Browser":"Mobile Safari",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/99.0.0.0 Safari\/537.36",
+        "Frequency":2.7,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 99.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 18_1 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/18.1 Mobile\/15E148 Safari\/604.1",
+        "Frequency":1.8,
+        "Operating system":"iPadOS 18.1",
+        "Browser":"Mobile Safari 18.1",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 4.4.4; Nexus 7 Build\/KTU84P) AppleWebKit\/537.36 (KHTML like Gecko) Chrome\/36.0.1985.135 Safari\/537.36",
+        "Frequency":0.9,
+        "Operating system":"Android 4.4.4",
+        "Browser":"Chrome 36.0.1985.135",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Nexus 7"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 13; SM-T837A) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/116.0.0.0 Safari\/537.36",
+        "Frequency":0.9,
+        "Operating system":"Android 13",
+        "Browser":"Chrome 116.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Galaxy Tab S4 10.5\""
+    },
+    {
+        "User agent":"Mozilla\/5.0 (X11; U; Linux armv7l like Android; en-us) AppleWebKit\/531.2+ (KHTML, like Gecko) Version\/5.0 Safari\/533.2+ Kindle\/3.0+",
+        "Frequency":0.9,
+        "Operating system":"GNU\/Linux",
+        "Browser":"Kindle Browser 3.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Kindle"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; U; Android 3.0.1; fr-fr; A500 Build\/HRI66) AppleWebKit\/534.13 (KHTML, like Gecko) Version\/4.0 Safari\/534.13",
+        "Frequency":0.9,
+        "Operating system":"Android 3.0.1",
+        "Browser":"Android Browser",
+        "section":"Most Common Tablet User Agents",
+        "Device":"Picasso"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/135.0.0.0 Safari\/537.36",
+        "Frequency":0.9,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 135.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/152.0.0.0 Safari\/537.36",
+        "Frequency":0.9,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 152.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (iPad; CPU OS 17_7_11 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/17.14 Mobile\/15E148 Safari\/604.1",
+        "Frequency":0.9,
+        "Operating system":"iPadOS 17.7.11",
+        "Browser":"Mobile Safari 17.14",
+        "section":"Most Common Tablet User Agents",
+        "Device":"iPad"
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 10; K) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/119.0.0.0 Safari\/537.36",
+        "Frequency":0.9,
+        "Operating system":"Android 10",
+        "Browser":"Chrome 119.0.0.0",
+        "section":"Most Common Tablet User Agents",
+        "Device":"K"
+    },
+    {
+        "User agent":"python-requests\/2.34.2",
+        "Frequency":91.8,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Python\/3.14 aiohttp\/3.14.5",
+        "Frequency":3.73,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"axios\/1.20.0",
+        "Frequency":1.01,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (compatible; Googlebot\/2.1; +http:\/\/www.google.com\/bot.html)",
+        "Frequency":0.77,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"curl\/8.23.0",
+        "Frequency":0.73,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"GuzzleHttp\/7",
+        "Frequency":0.41,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; QQDownload 732; .NET4.0C; .NET4.0E)",
+        "Frequency":0.27,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/124.0 Safari\/537.36 TIM-Monitor\/1.0",
+        "Frequency":0.18,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"HomeAssistant\/2026.11.3 aiohttp\/3.14.5 Python\/3.14",
+        "Frequency":0.15,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Linkwarden (Server-Side Fetch)",
+        "Frequency":0.14,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 6.0.1; Nexus 5X Build\/MMB29P) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.8127.107 Mobile Safari\/537.36 (compatible; Googlebot\/2.1; +http:\/\/www.google.com\/bot.html)",
+        "Frequency":0.12,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Linux; Android 6.0.1; Nexus 5X Build\/MMB29P) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/158.0.8127.88 Mobile Safari\/537.36 (compatible; Googlebot\/2.1; +http:\/\/www.google.com\/bot.html)",
+        "Frequency":0.11,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 AppleWebKit\/537.36 (KHTML, like Gecko; compatible; KeenableBot\/1.0; +https:\/\/keenable.ai\/bot)",
+        "Frequency":0.08,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"HomeAssistant\/2026.12.1 aiohttp\/3.14.5 Python\/3.14",
+        "Frequency":0.08,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Safari\/537.36 (compatible; meta-externalagent\/1.1 (+https:\/\/developers.facebook.com\/docs\/sharing\/webmasters\/crawler))",
+        "Frequency":0.08,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 AppleWebKit\/537.36 (KHTML, like Gecko; compatible; ClaudeBot\/1.0; +claudebot@anthropic.com)",
+        "Frequency":0.07,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Wget\/1.25.0",
+        "Frequency":0.07,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"Mozilla\/5.0 AppleWebKit\/537.36 (KHTML, like Gecko; compatible; bingbot\/2.0; +http:\/\/www.bing.com\/bingbot.htm) Chrome\/116.0.1938.76 Safari\/537.36",
+        "Frequency":0.07,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"RiverBot\/1.0 (+https:\/\/river.ai\/bot)",
+        "Frequency":0.06,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    },
+    {
+        "User agent":"MerchantSecurityScanner\/1.0 (+https:\/\/stri.pe\/go\/merchant-security-scanner)",
+        "Frequency":0.06,
+        "Operating system":null,
+        "Browser":null,
+        "section":"Most Common Bot User Agents",
+        "Device":null
+    }
+]
